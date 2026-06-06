@@ -1,0 +1,16 @@
+﻿{
+  "name": "arc-predict",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "deploy": "hardhat run scripts/deploy.js --network arc_testnet",
+    "compile": "hardhat compile",
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.0.0",
+    "hardhat": "^2.22.0"
+  }
+}
